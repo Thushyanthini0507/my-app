@@ -1,5 +1,14 @@
 import "./App.css";
 
+
+function Welcome(){
+  return(
+    <>
+    
+    </>
+  )
+}
+
 function App() {
   return (
     <>
