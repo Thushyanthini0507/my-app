@@ -1,0 +1,9 @@
+.header, .footer{
+  background-color: blue;
+  margin: 0px;
+  height: 60px;
+  padding: 0px;
+  color: aliceblue;
+  text-align: center;
+  align-content: center;
+}
