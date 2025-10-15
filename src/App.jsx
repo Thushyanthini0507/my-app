@@ -1,38 +1,29 @@
+// import "./App.css";
+// import StudentProfile from "./components/StudentProfile";
+
+// function App(props) {
+  
+//   return (
+//     <>
+//      <StudentProfile name="Thusi" email="abc@gmail.com"  />
+//     </>
+//   );
+// }
+
+// export default App;
+
+
+// props
+
 import "./App.css";
-
-function Welcome() {
-  return (
-    <>
-      <h2>Welcome to uki</h2>
-    </>
-  );
-}
-
-function Header() {
-  return (
-    <>
-      <h2 className="header">It's Header</h2>
-    </>
-  );
-}
-
-function Footer() {
-  return (
-    <>
-      <h2 className="footer">Its'Footer</h2>
-      <input type="button" value="Submit" />
-    </>
-  );
-}
-
+import StudentProfile from "./components/StudentProfile";
 function App() {
   return (
     <>
-      <div>
-        <Header />
-        <Welcome />
-        <Footer />
-      </div>
+      <StudentProfile name="Thusi" email="thusi@gmail.com" isPresent="true" />
+      <StudentProfile name="abc" email="abc@gmail.com" />
+      <StudentProfile name="def" email="efg@gmail.com" isPresent="true" />
+      <StudentProfile name="ghi" />
     </>
   );
 }
